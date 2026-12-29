@@ -1,0 +1,18 @@
+# HA 侧边栏独立仪表盘配置（对应现网 url_path: smart-toilet，标题「智能马桶」）
+# 现网为 Storage 模式，保存在 .storage/lovelace.smart_toilet。
+# 下面是对应的 Lovelace YAML 等价写法：
+title: 智能马桶
+views:
+  - title: 京东京造 黑鲸 Ultra
+    path: main
+    icon: mdi:toilet
+    type: sections
+    max_columns: 1
+    sections:
+      - type: grid
+        cards:
+          - type: custom:toilet-card
+            # image_base 默认是 /local/jzz_toilet（与当前线上保持一致）。
+            # 若将图片独立放在 /config/www/toilet-3d-panel/img/ 下，请改为：
+            # image_base: /local/toilet-3d-panel
+            # 可强制指定深浅色：dark_mode: true / false（默认跟随 HA 主题）

@@ -1,0 +1,21 @@
+{
+  "name": "toilet-card",
+  "version": "3.0.3",
+  "description": "京东京造黑鲸 Ultra 智能马桶 3D 控制界面（HA 侧边导航栏 custom:toilet-card）",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "1.8.1",
+    "@mdi/js": "7.4.47",
+    "embla-carousel": "8.6.0",
+    "motion": "15.0.3",
+    "number-flow": "0.6.2",
+    "vanilla-sonner": "0.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
